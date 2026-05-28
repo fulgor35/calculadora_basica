@@ -99,9 +99,9 @@ calculadora_basica/
 
 Este proyecto es de código abierto y está disponible bajo licencia MIT.
 
-## 👨‍💻 Autor
 
-Proyecto creado como parte del portafolio en FreeCodeCamp.
+
+
 
 ---
 
